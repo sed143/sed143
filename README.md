@@ -125,6 +125,30 @@ personal projects, and ongoing exploration.</sub>
 ![Codex](https://img.shields.io/badge/Codex-1B2940?style=flat-square)
 ![Antigravity](https://img.shields.io/badge/Antigravity-1B2940?style=flat-square)
 
+## ✦ Credentials & Training
+
+<div align="center">
+  <a href="https://www.credly.com/badges/189b78af-7710-4979-b3ae-91a2a5a80770/public_url">
+    <img src="./aws-cloud-foundations.png" width="110" alt="AWS Academy Cloud Foundations"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/64b0a7e2-fadb-4395-b0c8-ee84be45bce9/public_url">
+    <img src="./cisco-security-connectivity.png" width="110" alt="Security and Connectivity Support"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/2ae09bae-2ecc-4c56-b8d6-97362567f9cd/public_url">
+    <img src="./cisco-modern-ai.png" width="110" alt="Introduction to Modern AI"/>
+  </a>
+</div>
+
+<div align="center">
+  <sub>
+    <a href="https://www.credly.com/users/vher-sedgewick-esguerra">
+      View all credentials on Credly ↗
+    </a>
+  </sub>
+</div>
+
 ## ✦ Current Journey
 
 - Completing my undergraduate degree in Information Technology.
