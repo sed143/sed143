@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Sedgewick — Networking, Systems and Development" width="100%"/>
+<img src="./banner.webp" width="100%" alt="Quiet celestial nightscape"/>
+
+# Sedgewick
+
+**Networking · Systems · Development**
+
+✦
 
 </div>
 
