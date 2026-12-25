@@ -25,12 +25,40 @@ personal projects that combine technology with creativity.
 
 ## ✦ My Constellation
 
-*A growing collection of ideas, experiments, and personal projects.*
+*A little universe of ideas brought to life.*
 
-| Project | Description | Status |
-| :--- | :--- | :--- |
-| **Sedelia** | The Curious Little Star — a lightweight desktop companion. | In Development |
-| **Soluna** | Cryptocurrency intelligence and quantitative research. | On Hold |
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <img src="./sedelia.webp" width="150" alt="Sedelia"/>
+    </td>
+    <td width="75%">
+      <h3>✦ Sedelia</h3>
+      <i>The Curious Little Star</i>
+      <p>A lightweight desktop companion designed to bring
+      personality and a little warmth to your workspace.</p>
+      <p><code>In Development</code></p>
+      <a href="https://github.com/sed143/Sedelia">View Repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">
+      <img src="./soluna.webp" width="150" alt="Soluna"/>
+    </td>
+    <td width="75%">
+      <h3>☾ Soluna</h3>
+      <i>The Moon of Market Intelligence</i>
+      <p>A cryptocurrency market monitoring and quantitative
+      research project exploring data-driven trading strategies.</p>
+      <p><code>On Hold</code></p>
+      <a href="https://github.com/sed143/Soluna">View Repository ↗</a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <sub><i>More stars are yet to be discovered.</i></sub>
+</div>
 
 ## ✦ Areas of Interest
 
