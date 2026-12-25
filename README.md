@@ -23,6 +23,22 @@ Beyond my academic specialization, I enjoy exploring
 software development, artificial intelligence, and building
 personal projects that combine technology with creativity.
 
+## ✦ Infrastructure Labs
+
+*Bridging theory and practice through network design, systems administration, security, and infrastructure automation.*
+
+<div align="center">
+  <sub><i>The first lab is yet to come.</i></sub>
+</div>
+
+<!--
+Future infrastructure projects:
+- Enterprise Network Lab
+- Network Analysis Lab
+- Linux Server Administration Lab
+- Windows Server Administration Lab
+- Network Automation Lab
+-->
 ## ✦ My Constellation
 
 *A little universe of ideas brought to life.*
