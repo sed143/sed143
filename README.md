@@ -1,13 +1,6 @@
-
 <div align="center">
 
-# Sedgewick Esguerra
-
-**Networking · Systems · Development**
-
-*Building ideas into reality, one project at a time.*
-
-✦ ─────────────────── ✦
+<img src="./banner.svg" alt="Sedgewick — Networking, Systems and Development" width="100%"/>
 
 </div>
 
