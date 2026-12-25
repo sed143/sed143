@@ -69,13 +69,52 @@ personal projects that combine technology with creativity.
 - Software Development
 - Artificial Intelligence
 
+## ✦ Tools & Technologies
+
+<sub>Technologies I've worked with through academic coursework,
+personal projects, and ongoing exploration.</sub>
+
+### Networking & Infrastructure
+
+![Cisco](https://img.shields.io/badge/Cisco-1B2940?style=flat-square&logo=cisco&logoColor=DCE4F2)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1B2940?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-1B2940?style=flat-square&logo=linux&logoColor=DCE4F2)
+![Windows](https://img.shields.io/badge/Windows-1B2940?style=flat-square)
+![Windows Server](https://img.shields.io/badge/Windows_Server-1B2940?style=flat-square)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-1B2940?style=flat-square&logo=virtualbox&logoColor=DCE4F2)
+![VMware](https://img.shields.io/badge/VMware-1B2940?style=flat-square&logo=vmware&logoColor=DCE4F2)
+
+### Programming & Scripting
+
+![Python](https://img.shields.io/badge/Python-1B2940?style=flat-square&logo=python&logoColor=DCE4F2)
+![Bash](https://img.shields.io/badge/Bash-1B2940?style=flat-square&logo=gnubash&logoColor=DCE4F2)
+![PowerShell](https://img.shields.io/badge/PowerShell-1B2940?style=flat-square)
+![Java](https://img.shields.io/badge/Java-1B2940?style=flat-square&logo=openjdk&logoColor=DCE4F2)
+![C++](https://img.shields.io/badge/C%2B%2B-1B2940?style=flat-square&logo=cplusplus&logoColor=DCE4F2)
+![C#](https://img.shields.io/badge/C%23-1B2940?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-1B2940?style=flat-square&logo=php&logoColor=DCE4F2)
+
+### Platforms & Tools
+
+![VS Code](https://img.shields.io/badge/VS_Code-1B2940?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-1B2940?style=flat-square&logo=github&logoColor=DCE4F2)
+![Supabase](https://img.shields.io/badge/Supabase-1B2940?style=flat-square&logo=supabase&logoColor=DCE4F2)
+![Vercel](https://img.shields.io/badge/Vercel-1B2940?style=flat-square&logo=vercel&logoColor=DCE4F2)
+![Arduino](https://img.shields.io/badge/Arduino-1B2940?style=flat-square&logo=arduino&logoColor=DCE4F2)
+![Blender](https://img.shields.io/badge/Blender-1B2940?style=flat-square&logo=blender&logoColor=DCE4F2)
+
+### AI-Assisted Development
+
+![Codex](https://img.shields.io/badge/Codex-1B2940?style=flat-square)
+![Antigravity](https://img.shields.io/badge/Antigravity-1B2940?style=flat-square)
+
 ## ✦ Current Journey
 
 - Completing my undergraduate degree in Information Technology.
 - Gaining practical industry experience through my internship.
 - Developing Sedelia, a lightweight desktop companion.
 - Exploring the intersection of infrastructure, software, and AI.
-
+- Exploring network traffic analysis and packet inspection with Wireshark.
 ---
 
 <div align="center">
