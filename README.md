@@ -29,29 +29,29 @@ personal projects that combine technology with creativity.
 
 <table>
   <tr>
-    <td width="25%" align="center">
-      <img src="./sedelia.png" width="150" alt="Sedelia"/>
+    <td width="28%" align="center">
+      <img src="./sedelia-avatar.webp" height="170" alt="Sedelia"/>
     </td>
-    <td width="75%">
+    <td width="72%">
       <h3>✦ Sedelia</h3>
       <i>The Curious Little Star</i>
-      <p>A lightweight desktop companion designed to bring
-      personality and a little warmth to your workspace.</p>
+      <p>A lightweight desktop companion that brings
+      personality and warmth to your workspace.</p>
       <p><code>In Development</code></p>
-      <a href="https://github.com/sed143/Sedelia">View Repository ↗</a>
+      <a href="https://github.com/sed143/Sedelia">Explore Project ↗</a>
     </td>
   </tr>
   <tr>
-    <td width="25%" align="center">
+    <td width="28%" align="center">
       <img src="./soluna.webp" width="150" alt="Soluna"/>
     </td>
-    <td width="75%">
+    <td width="72%">
       <h3>☾ Soluna</h3>
       <i>The Moon of Market Intelligence</i>
       <p>A cryptocurrency market monitoring and quantitative
-      research project exploring data-driven trading strategies.</p>
+      research project exploring data-driven strategies.</p>
       <p><code>On Hold</code></p>
-      <a href="https://github.com/sed143/Soluna">View Repository ↗</a>
+      <a href="https://github.com/sed143/Soluna">Explore Project ↗</a>
     </td>
   </tr>
 </table>
