@@ -30,7 +30,7 @@ personal projects that combine technology with creativity.
 <table>
   <tr>
     <td width="25%" align="center">
-      <img src="./sedelia.webp" width="150" alt="Sedelia"/>
+      <img src="./sedelia.png" width="150" alt="Sedelia"/>
     </td>
     <td width="75%">
       <h3>✦ Sedelia</h3>
