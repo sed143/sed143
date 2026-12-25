@@ -99,6 +99,7 @@ personal projects, and ongoing exploration.</sub>
 ![Windows Server](https://img.shields.io/badge/Windows_Server-1B2940?style=flat-square)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-1B2940?style=flat-square&logo=virtualbox&logoColor=DCE4F2)
 ![VMware](https://img.shields.io/badge/VMware-1B2940?style=flat-square&logo=vmware&logoColor=DCE4F2)
+![AWS](https://img.shields.io/badge/AWS-1B2940?style=flat-square)
 
 ### Programming & Scripting
 
