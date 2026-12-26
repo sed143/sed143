@@ -41,7 +41,7 @@ Future infrastructure projects:
 -->
 ## ✦ My Constellation
 
-*A little universe of ideas brought to life.*
+*Personal software engineering projects.*
 
 <table>
   <tr>
