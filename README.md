@@ -10,7 +10,7 @@
 
 </div>
 
-## ✦ About Me
+##  About Me
 
 I'm a fourth-year BS Information Technology student at
 Central Luzon State University, specializing in Network Administration.
@@ -23,7 +23,7 @@ Beyond my academic specialization, I enjoy exploring
 software development, artificial intelligence, and building
 personal projects that combine technology with creativity.
 
-## ✦ Infrastructure Labs
+##  Infrastructure Labs
 
 *Bridging theory and practice through network design, systems administration, security, and infrastructure automation.*
 
@@ -39,7 +39,7 @@ Future infrastructure projects:
 - Windows Server Administration Lab
 - Network Automation Lab
 -->
-## ✦ My Constellation
+##  My Constellation
 
 *Personal software engineering projects.*
 
@@ -76,7 +76,7 @@ Future infrastructure projects:
   <sub><i>More stars are yet to be discovered.</i></sub>
 </div>
 
-## ✦ Areas of Interest
+##  Areas of Interest
 
 - Network Infrastructure
 - Computer Hardware and Server Management
@@ -85,7 +85,7 @@ Future infrastructure projects:
 - Software Development
 - Artificial Intelligence
 
-## ✦ Tools & Technologies
+##  Tools & Technologies
 
 <sub>Technologies I've worked with through academic coursework,
 personal projects, and ongoing exploration.</sub>
@@ -125,7 +125,7 @@ personal projects, and ongoing exploration.</sub>
 ![Codex](https://img.shields.io/badge/Codex-1B2940?style=flat-square)
 ![Antigravity](https://img.shields.io/badge/Antigravity-1B2940?style=flat-square)
 
-## ✦ Credentials & Training
+##  Credentials & Training
 
 <div align="center">
   <a href="https://www.credly.com/badges/189b78af-7710-4979-b3ae-91a2a5a80770/public_url">
@@ -149,7 +149,7 @@ personal projects, and ongoing exploration.</sub>
   </sub>
 </div>
 
-## ✦ Current Journey
+##  Current Journey
 
 - Completing my undergraduate degree in Information Technology.
 - Gaining practical industry experience through my internship.
